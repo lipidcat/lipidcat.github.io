@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1f55a5"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="16" cy="9.5" r="3.6"/><path d="M14.2 13.4c-2.6 2-2.6 4 0 5.8s2.6 3.8 0 5.8M17.8 13.4c2.6 2 2.6 4 0 5.8s-2.6 3.8 0 5.8"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .bg{fill:#fff;stroke:#dce3ee}
+    .vial{fill:#fff;stroke:#172842}
+    .cap{fill:#32a39b;stroke:#172842}
+    .cat{fill:#2e84d6}
+    .eye{stroke:#fff}
+    @media(prefers-color-scheme:dark){
+      .bg{fill:#172842;stroke:none}
+      .vial{fill:none;stroke:#fff}
+      .cap{fill:#82e1d6;stroke:#fff}
+      .cat{fill:#72c4f6}
+      .eye{stroke:#172842}
+    }
+  </style>
+  <rect class="bg" x="1" y="1" width="62" height="62" rx="14" stroke-width="2"/>
+  <g transform="translate(4.8 4.8) scale(0.85)">
+    <path class="vial" stroke-width="3.4" stroke-linejoin="round" d="M21 13V17.6C21 23 12 23.6 12 29.6V52.5A7 7 0 0 0 19 59.5H45A7 7 0 0 0 52 52.5V29.6C52 23.6 43 23 43 17.6V13Z"/>
+    <rect class="cap" x="17.5" y="4.5" width="29" height="8.5" rx="2.75" stroke-width="3.4" stroke-linejoin="round"/>
+    <path class="cat" d="M15.6 39.4H17.3L19.7 32.1Q21 29.9 22.9 31.2L27.5 35.2Q32 34.3 36.5 35.2L41.1 31.2Q43 29.9 44.3 32.1L46.7 39.4H48.4V52.6A3.4 3.4 0 0 1 45 56H19A3.4 3.4 0 0 1 15.6 52.6Z"/>
+    <path class="eye" fill="none" stroke-width="2.8" stroke-linecap="round" d="M21.6 47A3.4 2.85 0 0 1 28.4 47M35.6 47A3.4 2.85 0 0 1 42.4 47"/>
+  </g>
+</svg>

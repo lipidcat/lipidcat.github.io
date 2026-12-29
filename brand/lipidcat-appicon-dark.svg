@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Lipid CAT">
+  <title>Lipid CAT App Icon (Dark Mode)</title>
+  <rect width="64" height="64" rx="14" fill="#172842"/>
+  <g transform="translate(5.6 5.6) scale(0.825)">
+    <path fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" d="M21 13V17.6C21 23 12 23.6 12 29.6V52.5A7 7 0 0 0 19 59.5H45A7 7 0 0 0 52 52.5V29.6C52 23.6 43 23 43 17.6V13Z"/>
+    <rect x="17.5" y="4.5" width="29" height="8.5" rx="2.75" fill="#82E1D6" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+    <path fill="#72C4F6" d="M15.4 39.4H17.3L19.7 32.1Q21 29.9 22.9 31.2L27.5 35.2Q32 34.3 36.5 35.2L41.1 31.2Q43 29.9 44.3 32.1L46.7 39.4H48.6V52.6A3.4 3.4 0 0 1 45.2 56H18.8A3.4 3.4 0 0 1 15.4 52.6Z"/>
+    <path fill="none" stroke="#172842" stroke-width="2.55" stroke-linecap="round" d="M21.6 47A3.4 2.85 0 0 1 28.4 47M35.6 47A3.4 2.85 0 0 1 42.4 47"/>
+  </g>
+</svg>
