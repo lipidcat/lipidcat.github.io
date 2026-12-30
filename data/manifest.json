@@ -1,11 +1,11 @@
 {
  "version": "v0.3.2",
- "signature": "e0543b2bf210f5321bda8bfaacaf7ae3b2353faf95779bbbf617d4a0a7ea108a",
+ "signature": "6b9625649671dc4fe57609866ddedc9d98aaa4d832bb24d993ddf977686b349a",
  "bundle": {
   "file": "web_bundle_v0.3.2.json.gz",
-  "size": 3033680,
-  "raw": 9339193,
-  "sha256": "5381ec1b63c7894b1f1bd37096b01e6d2f08189097bd6b97d107f5e5a251ad8f"
+  "size": 3032046,
+  "raw": 9337022,
+  "sha256": "b06fe6b8c7465148a63b6d73ccd94833e931401dc4d465e33bea273b3b56f98a"
  },
  "downloads": {
   "Level1_Authentic_Standards.mgf": {
@@ -24,58 +24,58 @@
   },
   "Neg_Core_AHigh.mgf": {
    "file": "LipidCAT_v0.3.2_Neg_Core_AHigh.mgf.zip",
-   "size": 32871,
-   "raw": 252820,
-   "sha256": "c2e8413949da894c61f9d5faac24d2e2421f354f7dffd3cbce533318d16fdc7a",
+   "size": 32904,
+   "raw": 252926,
+   "sha256": "b7fd206adfcddbf2cfa1ee1089b0f92df7b2f44ab999b563e8ef6b3c36f77034",
    "records": 213
   },
   "Neg_Core_AHigh.msp": {
    "file": "LipidCAT_v0.3.2_Neg_Core_AHigh.msp.zip",
-   "size": 32820,
-   "raw": 254323,
-   "sha256": "df771be0ec35af43bb487834af5a9d7c884936fc70d0a499c3536a7ad15a995a",
+   "size": 32788,
+   "raw": 254429,
+   "sha256": "87acd1e2173d637efafd8b3f6541caf494ef233565f0c8020b69f503df308023",
    "records": 213
   },
   "Neg_Extended.mgf": {
    "file": "LipidCAT_v0.3.2_Neg_Extended.mgf.zip",
-   "size": 52524,
-   "raw": 464211,
-   "sha256": "90f9488de6ff6e3acd18b19bdf5d3ca392b698593baf7c4113ebb37f134a159a",
+   "size": 52526,
+   "raw": 464350,
+   "sha256": "7c2eb18b629c9c8654ae5934358f37c381958ecc63a8ab09c95c529d37c50b0b",
    "records": 401
   },
   "Neg_Extended.msp": {
    "file": "LipidCAT_v0.3.2_Neg_Extended.msp.zip",
-   "size": 52462,
-   "raw": 467005,
-   "sha256": "db1cfaee00e19f6354ef678ffa3c02e76ea86ea3496653763d41199de787f810",
+   "size": 52465,
+   "raw": 467144,
+   "sha256": "9b309ccea17427a99ea94f75d912229990267f9be70157138428dd3487936688",
    "records": 401
   },
   "Pos_Core_AHigh.mgf": {
    "file": "LipidCAT_v0.3.2_Pos_Core_AHigh.mgf.zip",
-   "size": 1861737,
-   "raw": 10020337,
-   "sha256": "b0191d8fc2d6f714db85917e10714816d28ac1296dbe48c34f7b4b91054bc3d5",
+   "size": 1861479,
+   "raw": 10020760,
+   "sha256": "33491fda28b661fc830923dcfe2a63e40f7fe6cef49fc35edcc999d9cba27422",
    "records": 7027
   },
   "Pos_Core_AHigh.msp": {
    "file": "LipidCAT_v0.3.2_Pos_Core_AHigh.msp.zip",
-   "size": 1860931,
-   "raw": 10068048,
-   "sha256": "2300e7b672f9409ae6780b7abf2af40be2901cf7b3eb3509fbb039bc9addc2f5",
+   "size": 1860680,
+   "raw": 10068471,
+   "sha256": "7a046f0ea68783fde33d4286b6f5bb6605d1a30f4734fa27cfeb1fa4dbea0994",
    "records": 7027
   },
   "Pos_Extended.mgf": {
    "file": "LipidCAT_v0.3.2_Pos_Extended.mgf.zip",
-   "size": 2395252,
-   "raw": 13578763,
-   "sha256": "bba12cebc58eb4f533587c121d44393d642520567673e6e49f2f2e364caa5a59",
+   "size": 2395145,
+   "raw": 13579374,
+   "sha256": "fdc2fe225e905c9bfe17709d310c5053056e92c24e681995f5e3001604269a22",
    "records": 9862
   },
   "Pos_Extended.msp": {
    "file": "LipidCAT_v0.3.2_Pos_Extended.msp.zip",
-   "size": 2392976,
-   "raw": 13644059,
-   "sha256": "45ee591f25959bc3b39d6c5ee6558b4778728495dda263cda76ba756d18918e0",
+   "size": 2392852,
+   "raw": 13644670,
+   "sha256": "7775cfae4ee1f8e80b2c25f0d645f929850e141bc721a24ba4f246b60f672bb7",
    "records": 9862
   },
   "Quarantine_RingingArtifacts.msp": {
@@ -87,51 +87,51 @@
   },
   "database.sqlite": {
    "file": "lipid_cat_v0.3.2.sqlite.zip",
-   "size": 5507974,
-   "raw": 31223808,
-   "sha256": "2f24acbbd041fc4fee5e11e00149dac36b76d635a7e4f012479e19fa9bb3fc39",
+   "size": 5495907,
+   "raw": 31158272,
+   "sha256": "429461c25c70a3cb9680faf85bad4f2a670e5f5b8a4e833cf47106b3c5639d91",
    "records": null
   },
   "compounds.csv": {
    "file": "LipidCAT_v0.3.2_compounds.csv.zip",
-   "size": 287928,
-   "raw": 3303652,
-   "sha256": "2a1575ad0e41e6c7de06465929735a2b6ed0ef3b52c3ee606e06934950f137cb",
-   "records": 10817
+   "size": 285787,
+   "raw": 3291726,
+   "sha256": "cfb557378699009cf12c74be001421a5440e9d73ba3ad4012afaa6407ac8ca9e",
+   "records": 10794
   },
   "compounds.parquet": {
    "file": "LipidCAT_v0.3.2_compounds.parquet.zip",
-   "size": 306412,
-   "raw": 426357,
-   "sha256": "b967a3aa47dbf4f6d083369f0187440d28699b76bf460c169e2fe0cbf5f08bed",
+   "size": 304949,
+   "raw": 424143,
+   "sha256": "331cb6c66f0991ff6b39f873869b8c51d4a5fb551e619d63287b7e3100b6d699",
    "records": null
   },
   "feature_container_evidence.csv": {
    "file": "LipidCAT_v0.3.2_feature_container_evidence.csv.zip",
-   "size": 97574,
-   "raw": 1438579,
-   "sha256": "f14b7a780f8038a74a862fd6b6ad43ae632e87b44724b6d73e26b256fe5f4cf2",
-   "records": 13512
+   "size": 97392,
+   "raw": 1435581,
+   "sha256": "2e97f8a8b72ff239548f328d8525319502f4cf01602740d44eeb404c010a799c",
+   "records": 13485
   },
   "feature_container_evidence.parquet": {
    "file": "LipidCAT_v0.3.2_feature_container_evidence.parquet.zip",
-   "size": 103267,
-   "raw": 172989,
-   "sha256": "cc154d8c32a2cdc1016cf91a84d57cf2b17de3dfa9c4678613ff33a78e7ca099",
+   "size": 103390,
+   "raw": 172995,
+   "sha256": "30c732694e66d8eb7afcc5f717ecc97d10fec8d89253e4a4ffbc197733a23f3b",
    "records": null
   },
   "features.csv": {
    "file": "LipidCAT_v0.3.2_features.csv.zip",
-   "size": 467319,
-   "raw": 5570400,
-   "sha256": "4985ebf38cef13be28bca9cd2c4e4ba662d25ec58f3e43aea4a40f444ad0d418",
-   "records": 11954
+   "size": 466165,
+   "raw": 5556632,
+   "sha256": "dda03f174c75b4b031099fda05e8dbee1d73fab6f7c041937c7758880de91aa6",
+   "records": 11926
   },
   "features.parquet": {
    "file": "LipidCAT_v0.3.2_features.parquet.zip",
-   "size": 424233,
-   "raw": 615083,
-   "sha256": "1781e138455bcc5a21289a7c7c669c8e1182a30fed54581d3051d9b5e3993992",
+   "size": 423744,
+   "raw": 614278,
+   "sha256": "bfa51208b46b1d6c3fba41893fbf43b24d33b6f6645cf89681812ef582173aff",
    "records": null
   },
   "level1_authentic_standards.csv": {
@@ -150,30 +150,30 @@
   },
   "ms1_candidate_pool.csv": {
    "file": "LipidCAT_v0.3.2_ms1_candidate_pool.csv.zip",
-   "size": 185068,
-   "raw": 2227955,
-   "sha256": "dee511a43f71da9a9078764344515b97f5eb966b1fc06b12c135ad1b0cbf9bd4",
-   "records": 5399
+   "size": 184904,
+   "raw": 2226921,
+   "sha256": "52533a2c0f7a47c39fb22c587f899f801b1a904f5d1a120fd46e3bf296522249",
+   "records": 5397
   },
   "ms1_candidate_pool.parquet": {
    "file": "LipidCAT_v0.3.2_ms1_candidate_pool.parquet.zip",
-   "size": 195750,
-   "raw": 287260,
-   "sha256": "96d40d09542a960478e55389d98d1b50decc5f2ee8149d3e80889396c03292fb",
+   "size": 195599,
+   "raw": 287125,
+   "sha256": "f94576296f61326036af11845aa09b8a8b084463b50c4eea0d33bc7adfcdec70",
    "records": null
   },
   "primary_ms2_features.csv": {
    "file": "LipidCAT_v0.3.2_primary_ms2_features.csv.zip",
-   "size": 280688,
-   "raw": 3343221,
-   "sha256": "0f99772c019c7ed519aa63be496a7ada5a0e34ab25963cde4b675746e63c2e7a",
-   "records": 6555
+   "size": 279730,
+   "raw": 3330487,
+   "sha256": "780cef0c098555dce2f95d18e8672d6ecc08db587c60a09fdd27912b3b227408",
+   "records": 6529
   },
   "primary_ms2_features.parquet": {
    "file": "LipidCAT_v0.3.2_primary_ms2_features.parquet.zip",
-   "size": 265889,
-   "raw": 382461,
-   "sha256": "30ba6c3a38ee4c5478e4a73c75ba494d12e487b8345a5f0094ebf0c47d9b8efd",
+   "size": 265644,
+   "raw": 381120,
+   "sha256": "b84c4583d5368ac7c87b6e65ceb3d95811001e94410b1a838789b444ecec76ca",
    "records": null
   },
   "quarantine_artifacts.csv": {
@@ -192,16 +192,16 @@
   },
   "spectra.csv": {
    "file": "LipidCAT_v0.3.2_spectra.csv.zip",
-   "size": 2264858,
-   "raw": 8049675,
-   "sha256": "1e7c9bc4a658884ebcf3a4e5e54ede170d7210ebb29f41303d94a0acfae6b386",
+   "size": 2264823,
+   "raw": 8049679,
+   "sha256": "92b979b42bed80d6e26046680bb094e236e252327591c5b00ed18445d4060534",
    "records": 11092
   },
   "spectra.parquet": {
    "file": "LipidCAT_v0.3.2_spectra.parquet.zip",
-   "size": 3174147,
-   "raw": 3769361,
-   "sha256": "642e0ddd6a0b7ecd4b787dfad44abbad14a3942a80e77c6494df0dc211a62cff",
+   "size": 3170839,
+   "raw": 3772715,
+   "sha256": "2ce3739b6860572550c65fddcf44ee1c979ef8c444fa79f58534b7a7c072db54",
    "records": null
   }
  }
