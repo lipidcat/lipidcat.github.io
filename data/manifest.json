@@ -1,207 +1,207 @@
 {
- "version": "v0.3.1",
- "signature": "933dce0a196d4a1a8f6a81284093b35e82439d4113d6b862acfdfb2cacd9ebe9",
+ "version": "v0.3.2",
+ "signature": "8642724374ee3069f71b5a94ab7797b4b0f9720854ba5b669eeb9bf5ae13865d",
  "bundle": {
-  "file": "web_bundle_v0.3.1.json.gz",
-  "size": 2739093,
-  "raw": 7545938,
-  "sha256": "e410f982920c6fd10bb31f59286b4cd54547f51f666d1a66e6b577b40c0ba9ef"
+  "file": "web_bundle_v0.3.2.json.gz",
+  "size": 2734260,
+  "raw": 7536341,
+  "sha256": "0a8808503099c05fb989d6df8b872c7b4784935696b82f6e7a066aad4a1dff06"
  },
  "downloads": {
   "Level1_Authentic_Standards.mgf": {
-   "file": "LipidCAT_v0.3.1_Level1_Authentic_Standards.mgf.zip",
+   "file": "LipidCAT_v0.3.2_Level1_Authentic_Standards.mgf.zip",
    "size": 269828,
    "raw": 980162,
-   "sha256": "68065ca025cc90a92a2bb1f83c7fe1671d92deafc8956c39865946b64480a183",
+   "sha256": "cf21d370ea09afe315dd3bbcaa0bf7e0220c3efb3b8489a324872497a13268dd",
    "records": 414
   },
   "Level1_Authentic_Standards.msp": {
-   "file": "LipidCAT_v0.3.1_Level1_Authentic_Standards.msp.zip",
-   "size": 270737,
+   "file": "LipidCAT_v0.3.2_Level1_Authentic_Standards.msp.zip",
+   "size": 270738,
    "raw": 986615,
-   "sha256": "65844181291ded9e1daaecdb406e908a42ce6451cf0503877f96af67c428ae9d",
+   "sha256": "5ad8c56ca08b8b0bba2710ab47f18934940c3594c1e668409156d0cbdae3e593",
    "records": 414
   },
   "Neg_Core_AHigh.mgf": {
-   "file": "LipidCAT_v0.3.1_Neg_Core_AHigh.mgf.zip",
-   "size": 32872,
+   "file": "LipidCAT_v0.3.2_Neg_Core_AHigh.mgf.zip",
+   "size": 32871,
    "raw": 252820,
-   "sha256": "f22953867c2b45397f3f76b117ec9e7e95ac2b2440652807cbe6832f0bece490",
+   "sha256": "c2e8413949da894c61f9d5faac24d2e2421f354f7dffd3cbce533318d16fdc7a",
    "records": 213
   },
   "Neg_Core_AHigh.msp": {
-   "file": "LipidCAT_v0.3.1_Neg_Core_AHigh.msp.zip",
-   "size": 32821,
+   "file": "LipidCAT_v0.3.2_Neg_Core_AHigh.msp.zip",
+   "size": 32820,
    "raw": 254323,
-   "sha256": "e67c8079a14322251551b9b524e6f8de26bd1cfa6af3a6b766f69b1d6e4d7b4f",
+   "sha256": "df771be0ec35af43bb487834af5a9d7c884936fc70d0a499c3536a7ad15a995a",
    "records": 213
   },
   "Neg_Extended.mgf": {
-   "file": "LipidCAT_v0.3.1_Neg_Extended.mgf.zip",
+   "file": "LipidCAT_v0.3.2_Neg_Extended.mgf.zip",
    "size": 52524,
    "raw": 464211,
-   "sha256": "9ed38052f7c9a7de859501d37b7c6eedd707928cb47e6828ec64c94cabf1888a",
+   "sha256": "90f9488de6ff6e3acd18b19bdf5d3ca392b698593baf7c4113ebb37f134a159a",
    "records": 401
   },
   "Neg_Extended.msp": {
-   "file": "LipidCAT_v0.3.1_Neg_Extended.msp.zip",
+   "file": "LipidCAT_v0.3.2_Neg_Extended.msp.zip",
    "size": 52462,
    "raw": 467005,
-   "sha256": "6eafa1a0fa0c3bc24451c6126a9d25c6c66934324b607e0cc1a2d441738b6a52",
+   "sha256": "db1cfaee00e19f6354ef678ffa3c02e76ea86ea3496653763d41199de787f810",
    "records": 401
   },
   "Pos_Core_AHigh.mgf": {
-   "file": "LipidCAT_v0.3.1_Pos_Core_AHigh.mgf.zip",
-   "size": 1846240,
-   "raw": 9933524,
-   "sha256": "9baa7e39d6c98ee0f026f5e349ae1d42809d408aaaf502b601213434c21de089",
-   "records": 6970
+   "file": "LipidCAT_v0.3.2_Pos_Core_AHigh.mgf.zip",
+   "size": 1861737,
+   "raw": 10020337,
+   "sha256": "b0191d8fc2d6f714db85917e10714816d28ac1296dbe48c34f7b4b91054bc3d5",
+   "records": 7027
   },
   "Pos_Core_AHigh.msp": {
-   "file": "LipidCAT_v0.3.1_Pos_Core_AHigh.msp.zip",
-   "size": 1845363,
-   "raw": 9980807,
-   "sha256": "e03ef687d347289a01773a8f1e89bf203c534ea047246d3ae43302b0c257f2eb",
-   "records": 6970
+   "file": "LipidCAT_v0.3.2_Pos_Core_AHigh.msp.zip",
+   "size": 1860931,
+   "raw": 10068048,
+   "sha256": "2300e7b672f9409ae6780b7abf2af40be2901cf7b3eb3509fbb039bc9addc2f5",
+   "records": 7027
   },
   "Pos_Extended.mgf": {
-   "file": "LipidCAT_v0.3.1_Pos_Extended.mgf.zip",
-   "size": 2402940,
-   "raw": 13624654,
-   "sha256": "d87979f92017902f0af76d5b72b9d5bc7342ecd9df6bafa464aab16388345a0a",
-   "records": 9895
+   "file": "LipidCAT_v0.3.2_Pos_Extended.mgf.zip",
+   "size": 2395252,
+   "raw": 13578763,
+   "sha256": "bba12cebc58eb4f533587c121d44393d642520567673e6e49f2f2e364caa5a59",
+   "records": 9862
   },
   "Pos_Extended.msp": {
-   "file": "LipidCAT_v0.3.1_Pos_Extended.msp.zip",
-   "size": 2400876,
-   "raw": 13690135,
-   "sha256": "9bc732b4e7f001fa9d9c29624046210494aaa3eaee2bd85d6dacaff560824918",
-   "records": 9895
+   "file": "LipidCAT_v0.3.2_Pos_Extended.msp.zip",
+   "size": 2392976,
+   "raw": 13644059,
+   "sha256": "45ee591f25959bc3b39d6c5ee6558b4778728495dda263cda76ba756d18918e0",
+   "records": 9862
   },
   "Quarantine_RingingArtifacts.msp": {
-   "file": "LipidCAT_v0.3.1_Quarantine_RingingArtifacts.msp.zip",
+   "file": "LipidCAT_v0.3.2_Quarantine_RingingArtifacts.msp.zip",
    "size": 5369,
    "raw": 18600,
-   "sha256": "9d99eefbe0e6ee91ebfd5d5722841e5e6f22b7a940675fc2c957dd087880c5fd",
+   "sha256": "12b0fe4ed7364ef09fc99ce2ad0e3c3f903f25f0eb6bc9a5a692d0e99797b869",
    "records": 25
   },
   "database.sqlite": {
-   "file": "lipid_cat_v0.3.1.sqlite.zip",
-   "size": 5505394,
-   "raw": 31256576,
-   "sha256": "abe68c59028571a3033af885d503bab4a7e220856e38e2d66f0fbcf182383662",
+   "file": "lipid_cat_v0.3.2.sqlite.zip",
+   "size": 5502215,
+   "raw": 31211520,
+   "sha256": "c71e9b438cab0d34793c5f4e422266cef00c2819fecf75efdcadd35d2016cf1c",
    "records": null
   },
   "compounds.csv": {
-   "file": "LipidCAT_v0.3.1_compounds.csv.zip",
-   "size": 286066,
-   "raw": 3303381,
-   "sha256": "fc8319f090a6700febaa03924167d22bc706ddbfb8efac103c414b4a767f0f75",
-   "records": 10840
+   "file": "LipidCAT_v0.3.2_compounds.csv.zip",
+   "size": 287920,
+   "raw": 3303652,
+   "sha256": "f407b1d88f4816cda1c1a333531b3a88cd8bd5e930166103cd37797451a10c46",
+   "records": 10817
   },
   "compounds.parquet": {
-   "file": "LipidCAT_v0.3.1_compounds.parquet.zip",
-   "size": 304789,
-   "raw": 425184,
-   "sha256": "2d70f90e2b4e0449c1d2fd417a9b2b0506283628b2913a2e440cd7e7a3b07172",
+   "file": "LipidCAT_v0.3.2_compounds.parquet.zip",
+   "size": 306413,
+   "raw": 426357,
+   "sha256": "d1d91e4488654e9c9b339c551c0d5c6ce9609febbda2edfd26a2a3ae92ff231c",
    "records": null
   },
   "feature_container_evidence.csv": {
-   "file": "LipidCAT_v0.3.1_feature_container_evidence.csv.zip",
-   "size": 92743,
-   "raw": 1434112,
-   "sha256": "6e1426cc8f5d9b08bacbe99815063723b6c3e585c95eb54f8bcce9e702ed8a5c",
-   "records": 13535
+   "file": "LipidCAT_v0.3.2_feature_container_evidence.csv.zip",
+   "size": 92591,
+   "raw": 1431769,
+   "sha256": "ee7f80fbb72267bb076e7988adecd82d9ae3988b8019090456e475e033cdb925",
+   "records": 13512
   },
   "feature_container_evidence.parquet": {
-   "file": "LipidCAT_v0.3.1_feature_container_evidence.parquet.zip",
-   "size": 96450,
-   "raw": 166020,
-   "sha256": "3acbbb3e51fcd7ff8bda86218ad242aaa0df5a46625060a655824475c7001724",
+   "file": "LipidCAT_v0.3.2_feature_container_evidence.parquet.zip",
+   "size": 96649,
+   "raw": 165683,
+   "sha256": "eeb7bced8f36c35518b50d1cd041deb6d8a1c0ef4e4a3d5f14a11c44a098b7d1",
    "records": null
   },
   "features.csv": {
-   "file": "LipidCAT_v0.3.1_features.csv.zip",
-   "size": 466031,
-   "raw": 5575122,
-   "sha256": "c7cd546eca44955cabfab8fc03df3d8dec71f20e7c0e92352f5a16b627684d5d",
-   "records": 11977
+   "file": "LipidCAT_v0.3.2_features.csv.zip",
+   "size": 467249,
+   "raw": 5570400,
+   "sha256": "5d10d91da4af41e9cee62677c047892aec091254c01c24b31831703a0e750018",
+   "records": 11954
   },
   "features.parquet": {
-   "file": "LipidCAT_v0.3.1_features.parquet.zip",
-   "size": 423012,
-   "raw": 615055,
-   "sha256": "a888ab13d67bbb39f63fe93421995506ad9ea103f7bfafb614d12c4f8ed30908",
+   "file": "LipidCAT_v0.3.2_features.parquet.zip",
+   "size": 424227,
+   "raw": 615095,
+   "sha256": "7f501bfd461e0bb199440785cade4af1aaf3da2b91d70443157f538dead5c6ba",
    "records": null
   },
   "level1_authentic_standards.csv": {
-   "file": "LipidCAT_v0.3.1_level1_authentic_standards.csv.zip",
+   "file": "LipidCAT_v0.3.2_level1_authentic_standards.csv.zip",
    "size": 272664,
    "raw": 956596,
-   "sha256": "46397962d8e36dbf263821e4db265602c722dbf402c28a7ddeb3179667deedda",
+   "sha256": "5bc176e4eb40f49d5deacd73f274965239f9bfc33f68e2b978ccd9dddd107f8b",
    "records": 414
   },
   "level1_authentic_standards.parquet": {
-   "file": "LipidCAT_v0.3.1_level1_authentic_standards.parquet.zip",
+   "file": "LipidCAT_v0.3.2_level1_authentic_standards.parquet.zip",
    "size": 385364,
    "raw": 479270,
-   "sha256": "928661694dbaaf96972fc13adbaef29bdd5c94ff314c988d45d336bd4ee4105a",
+   "sha256": "1ecedac7cff345d13570c9258e89b9d33d159bdb518d560b4b23e6db35ad8a82",
    "records": null
   },
   "ms1_candidate_pool.csv": {
-   "file": "LipidCAT_v0.3.1_ms1_candidate_pool.csv.zip",
+   "file": "LipidCAT_v0.3.2_ms1_candidate_pool.csv.zip",
    "size": 185081,
    "raw": 2227955,
-   "sha256": "c8184467d6630ded5cda15e2d4c4302eb50afc4c0d3430097dd5897d1e4c7dad",
+   "sha256": "0b47ab6837fe76b3812b9d3b1bac27a7b05b3e2ef21fb895239620cc8a14def5",
    "records": 5399
   },
   "ms1_candidate_pool.parquet": {
-   "file": "LipidCAT_v0.3.1_ms1_candidate_pool.parquet.zip",
+   "file": "LipidCAT_v0.3.2_ms1_candidate_pool.parquet.zip",
    "size": 195913,
    "raw": 287302,
-   "sha256": "f43166cbd78c415b436fbdc7f0f08e3ed0b0ca3778ddae8dbaceeb5538362c2b",
+   "sha256": "3e089f1da4cb4f28fc0ad2a7bc22c7d6f9ac35b3a7cdccaae2a0074b5c76a518",
    "records": null
   },
   "primary_ms2_features.csv": {
-   "file": "LipidCAT_v0.3.1_primary_ms2_features.csv.zip",
-   "size": 279483,
-   "raw": 3347943,
-   "sha256": "caf2e1eb7a2ded2306f27dcbfb306e0468224bb627137486e5b02eb5ca85054d",
-   "records": 6578
+   "file": "LipidCAT_v0.3.2_primary_ms2_features.csv.zip",
+   "size": 280688,
+   "raw": 3343221,
+   "sha256": "0f99772c019c7ed519aa63be496a7ada5a0e34ab25963cde4b675746e63c2e7a",
+   "records": 6555
   },
   "primary_ms2_features.parquet": {
-   "file": "LipidCAT_v0.3.1_primary_ms2_features.parquet.zip",
-   "size": 264979,
-   "raw": 381861,
-   "sha256": "d81a5318b16001c4a1bbd96fa0fdcf3a4f6741bca4799ea221c130492426bed7",
+   "file": "LipidCAT_v0.3.2_primary_ms2_features.parquet.zip",
+   "size": 265889,
+   "raw": 382461,
+   "sha256": "30ba6c3a38ee4c5478e4a73c75ba494d12e487b8345a5f0094ebf0c47d9b8efd",
    "records": null
   },
   "quarantine_artifacts.csv": {
-   "file": "LipidCAT_v0.3.1_quarantine_artifacts.csv.zip",
+   "file": "LipidCAT_v0.3.2_quarantine_artifacts.csv.zip",
    "size": 1027,
    "raw": 3928,
-   "sha256": "42a62aa1fed02d145f0c040a74d5f98761ba87548a3086eb61d921c6ef59c1e4",
+   "sha256": "940eedff9beb4bf90bcbcc5e0817ca9f651269426c9cefe0c5957c44b818e16f",
    "records": 16
   },
   "quarantine_artifacts.parquet": {
-   "file": "LipidCAT_v0.3.1_quarantine_artifacts.parquet.zip",
+   "file": "LipidCAT_v0.3.2_quarantine_artifacts.parquet.zip",
    "size": 3249,
    "raw": 7748,
-   "sha256": "5ff32f8fddabdd1aa636cddb307d62a884923e1147881dcc0dea60b220b313cc",
+   "sha256": "fc20dea65cda756923bc8edf459306396efe5a4deb3558b6f55fa74c0d2805c6",
    "records": null
   },
   "spectra.csv": {
-   "file": "LipidCAT_v0.3.1_spectra.csv.zip",
-   "size": 2272260,
-   "raw": 8076516,
-   "sha256": "152c00c9dcd4c4c6d269c216856a8cbb7cb42e8edbb3e12eae5ab6336e7d27bd",
-   "records": 11125
+   "file": "LipidCAT_v0.3.2_spectra.csv.zip",
+   "size": 2264858,
+   "raw": 8049675,
+   "sha256": "1e7c9bc4a658884ebcf3a4e5e54ede170d7210ebb29f41303d94a0acfae6b386",
+   "records": 11092
   },
   "spectra.parquet": {
-   "file": "LipidCAT_v0.3.1_spectra.parquet.zip",
-   "size": 3181385,
-   "raw": 3785658,
-   "sha256": "2a7e779f52983e116bd4e26776d64b245fa658ef74167ceaa0f353a28f81ee06",
+   "file": "LipidCAT_v0.3.2_spectra.parquet.zip",
+   "size": 3174147,
+   "raw": 3769361,
+   "sha256": "642e0ddd6a0b7ecd4b787dfad44abbad14a3942a80e77c6494df0dc211a62cff",
    "records": null
   }
  }
