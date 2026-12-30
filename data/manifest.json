@@ -1,11 +1,11 @@
 {
  "version": "v0.3.2",
- "signature": "fba5bd0fa0b52468551373bb47bc61ecfa3899ba42d8ede55d498b1d7f846284",
+ "signature": "e0543b2bf210f5321bda8bfaacaf7ae3b2353faf95779bbbf617d4a0a7ea108a",
  "bundle": {
   "file": "web_bundle_v0.3.2.json.gz",
-  "size": 3033663,
+  "size": 3033680,
   "raw": 9339193,
-  "sha256": "78ea8386fbcee44331683a1cf03aad568e6a310bd560eb573a4b553a9598ec8c"
+  "sha256": "5381ec1b63c7894b1f1bd37096b01e6d2f08189097bd6b97d107f5e5a251ad8f"
  },
  "downloads": {
   "Level1_Authentic_Standards.mgf": {
@@ -87,23 +87,23 @@
   },
   "database.sqlite": {
    "file": "lipid_cat_v0.3.2.sqlite.zip",
-   "size": 5507846,
+   "size": 5507974,
    "raw": 31223808,
-   "sha256": "1a5ab6fbbee17e6ce42dd9258b52cf23b421ed9abd1ed4cf85e63709c493bb0f",
+   "sha256": "2f24acbbd041fc4fee5e11e00149dac36b76d635a7e4f012479e19fa9bb3fc39",
    "records": null
   },
   "compounds.csv": {
    "file": "LipidCAT_v0.3.2_compounds.csv.zip",
-   "size": 287920,
+   "size": 287928,
    "raw": 3303652,
-   "sha256": "f407b1d88f4816cda1c1a333531b3a88cd8bd5e930166103cd37797451a10c46",
+   "sha256": "2a1575ad0e41e6c7de06465929735a2b6ed0ef3b52c3ee606e06934950f137cb",
    "records": 10817
   },
   "compounds.parquet": {
    "file": "LipidCAT_v0.3.2_compounds.parquet.zip",
-   "size": 306413,
+   "size": 306412,
    "raw": 426357,
-   "sha256": "d1d91e4488654e9c9b339c551c0d5c6ce9609febbda2edfd26a2a3ae92ff231c",
+   "sha256": "b967a3aa47dbf4f6d083369f0187440d28699b76bf460c169e2fe0cbf5f08bed",
    "records": null
   },
   "feature_container_evidence.csv": {
@@ -122,16 +122,16 @@
   },
   "features.csv": {
    "file": "LipidCAT_v0.3.2_features.csv.zip",
-   "size": 467249,
+   "size": 467319,
    "raw": 5570400,
-   "sha256": "5d10d91da4af41e9cee62677c047892aec091254c01c24b31831703a0e750018",
+   "sha256": "4985ebf38cef13be28bca9cd2c4e4ba662d25ec58f3e43aea4a40f444ad0d418",
    "records": 11954
   },
   "features.parquet": {
    "file": "LipidCAT_v0.3.2_features.parquet.zip",
-   "size": 424227,
-   "raw": 615095,
-   "sha256": "7f501bfd461e0bb199440785cade4af1aaf3da2b91d70443157f538dead5c6ba",
+   "size": 424233,
+   "raw": 615083,
+   "sha256": "1781e138455bcc5a21289a7c7c669c8e1182a30fed54581d3051d9b5e3993992",
    "records": null
   },
   "level1_authentic_standards.csv": {
@@ -150,16 +150,16 @@
   },
   "ms1_candidate_pool.csv": {
    "file": "LipidCAT_v0.3.2_ms1_candidate_pool.csv.zip",
-   "size": 185081,
+   "size": 185068,
    "raw": 2227955,
-   "sha256": "0b47ab6837fe76b3812b9d3b1bac27a7b05b3e2ef21fb895239620cc8a14def5",
+   "sha256": "dee511a43f71da9a9078764344515b97f5eb966b1fc06b12c135ad1b0cbf9bd4",
    "records": 5399
   },
   "ms1_candidate_pool.parquet": {
    "file": "LipidCAT_v0.3.2_ms1_candidate_pool.parquet.zip",
-   "size": 195913,
-   "raw": 287302,
-   "sha256": "3e089f1da4cb4f28fc0ad2a7bc22c7d6f9ac35b3a7cdccaae2a0074b5c76a518",
+   "size": 195750,
+   "raw": 287260,
+   "sha256": "96d40d09542a960478e55389d98d1b50decc5f2ee8149d3e80889396c03292fb",
    "records": null
   },
   "primary_ms2_features.csv": {
