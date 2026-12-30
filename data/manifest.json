@@ -1,11 +1,11 @@
 {
  "version": "v0.3.2",
- "signature": "526fdb2277977cd919eba3c68ffaeb0abd1d6b46fb5c7ae31f470a2dac4a346c",
+ "signature": "93b694c3c65686d08898c2123496ca734b8103f76fcef9588cadfcb3484bd885",
  "bundle": {
   "file": "web_bundle_v0.3.2.json.gz",
-  "size": 2905723,
-  "raw": 8419729,
-  "sha256": "6dd6baf8b3a644e27c415ef2bc92104bbcafe94580f787fa05fa7c2d840eed21"
+  "size": 3030252,
+  "raw": 9338915,
+  "sha256": "7448b9d75c1c6c46646dfec849dd6e9a5fcb1636fc59ddc6dbb17dd9dfe46781"
  },
  "downloads": {
   "Level1_Authentic_Standards.mgf": {
